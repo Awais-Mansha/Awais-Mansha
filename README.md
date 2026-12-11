@@ -1,7 +1,7 @@
-# 👋 Hi, I'm Awais Mansha
+# 👋 Hi, I'm Muhammad Awais Mansha
 
 ### Senior Android & Flutter Engineer
-**Fintech · Payments · Real-Time Systems · African & European Markets**
+**Fintech · Payments · Real-Time Systems · Mobile Security**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/awais-mansha)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d78c2074d0e278ff)
@@ -15,11 +15,11 @@
 
 <table>
   <tr>
-    <td align="center"><h2>170K+</h2>Total App Downloads</td>
-    <td align="center"><h2>70K+</h2>Active Users Served</td>
+    <td align="center"><h2>255K+</h2>Total App Downloads</td>
+    <td align="center"><h2>150K+</h2>Active Users Served</td>
     <td align="center"><h2>99%</h2>Crash-Free Rate</td>
     <td align="center"><h2>4+</h2>Years Professional Experience</td>
-    <td align="center"><h2>3</h2>Continents Served</td>
+    <td align="center"><h2>3+</h2>International Payment Markets</td>
   </tr>
 </table>
 
@@ -29,9 +29,9 @@
 
 I'm a **Senior Mobile Engineer** based in Pakistan, building production-grade Android and Flutter applications for international clients across **Africa, Europe, and the UK**.
 
-My specialization is **fintech** — I've independently architected and shipped digital wallets, tontine platforms, multi-tier subscription engines, and cross-border payment integrations from the ground up. My apps are used by real people every day, maintained at **99% crash-free stability** using Sentry and Firebase Crashlytics.
+My specialization is **fintech**. I design and ship digital wallets, tontine platforms, multi-tier subscription systems, and cross-border payment integrations from the ground up. Security is a daily part of that work: phone-based authentication, OTP verification, KYC flows, and fraud and bot protection on apps that handle real people's money. My apps are monitored with Sentry and Firebase Crashlytics and maintain **99% crash-free stability**.
 
-Currently working remotely with a **France-based company (Gara)** as part of a cross-functional team of 6+ engineers — collaborating directly with French product managers, designers, and backend engineers across time zones.
+I currently work remotely with a **France-based company (Gara)**, collaborating directly with French product managers, designers, and backend engineers across time zones.
 
 > *"Awais is a dependable and smart engineer, with a talent for reverse engineering complex systems... Any company would be fortunate to have him on their team."*
 > — **Jack Butler, Senior Solutions Engineer | OWASP Leader**
@@ -40,65 +40,73 @@ Currently working remotely with a **France-based company (Gara)** as part of a c
 
 ## 🏆 Featured Apps (Live on Google Play)
 
-| App | Platform | Downloads | Users | Domain |
-|-----|----------|-----------|-------|--------|
-| [IslamForever](#islamforever) | Flutter | 100,000+ | 50,000+ | Media Streaming |
-| [Gara](#gara) | Android/Kotlin | 50,000+ | 20,000+ | Entertainment / Fintech |
-| [Paybag](#paybag) | Flutter/Android | 5,000+ | 2,000–3,000 | Live Commerce |
-| [Paykko](#paykko) | Flutter | Launched Feb 2025 | Growing | Fintech / Tontine |
+| App | Platform | Downloads | Active Users | Domain |
+|-----|----------|-----------|--------------|--------|
+| **Paykko** | Flutter | 100K+ | 50K+ | Fintech / Tontine & Wallet (launched Feb 2026) |
+| **IslamForever** | Flutter (Android & iOS) | 100K+ | 50K+ | Media Streaming |
+| **Gara** | Android / Kotlin | 50K+ | 10K+ | Entertainment / Subscriptions |
+| **Paybag** | Flutter / Android | 5K+ | 3K+ | Live Video Commerce |
 
 ---
 
 ## 💼 Professional Experience
 
 ### 🇫🇷 Android & Flutter Engineer — Gara *(Feb 2023 – Present)*
-*Remote | Toulouse, France | Team of 6+ Engineers*
+*Remote | Toulouse, France | Cross-functional team*
 
-**Gara** is a digital entertainment super-app for African markets — games, eBooks, comics, webtoons, and HTML5 online gaming.
+**Gara: Digital Entertainment Platform** *(Android, Kotlin)*
+- Architected and owned the full content delivery pipeline: discovery, offline downloads, DRM-compliant playback, and integrated HTML5 game sessions
+- Independently designed the **Gara Pass subscription engine** (daily, weekly, monthly tiers), handling failed payments and grace periods, with multiple African payment gateways and full Play Store billing compliance
+- Own production stability with **Firebase Crashlytics and Sentry**, maintaining a **99% crash-free rate** across the 50K+ download base
+- Lead code review cycles, contribute to architecture decisions, and present technical trade-offs directly to French product stakeholders
 
-- Architected the full content delivery pipeline: discovery → offline downloads → DRM playback → HTML5 game sessions
-- Independently designed the **Gara Pass subscription engine** (daily/weekly/monthly) with multiple African payment gateways and full Play Store billing compliance
-- Own production stability via **Firebase Crashlytics & Sentry** — maintaining **99% crash-free rate** over 2+ years
-- Lead code reviews and contribute to architectural decisions across sprint cycles
-- Present technical trade-offs directly to French product stakeholders
-
-**Paykko** is a fintech tontine & wallet platform for the same African audience, launched February 2025.
-
-- Sole mobile engineer — architected and built the entire platform from scratch
-- Built tontine engine: group creation, contribution tracking, automated round-robin payout sequencing
-- Implemented secure wallet: deposits, withdrawals, KYC identity verification, transaction history
-- Delivered real-time push notifications for payment confirmations and payout alerts
+**Paykko: Digital Tontine & Wallet Platform** *(Flutter)*
+- Solely architected and built the **tontine management system**: group creation, member onboarding, contribution tracking, and automated round-robin payout sequencing, with full financial data integrity
+- Built a secure **wallet**: deposits, withdrawals, running balance, transaction history, and KYC identity verification, defining API contracts with backend engineers
+- Designed real-time **push notification architecture** for payment confirmations and payout alerts ahead of the **February 2026 launch**
+- Own post-launch **authentication (AWS Cognito)**, in-app review instrumentation, and cross-platform release stability as the app grew to **100K+ downloads and 50K+ active users**
+- Resolved critical production issues: a Cognito phone-update race condition, region-specific sign-in retry failures, Android Keystore corruption handling, and an iOS App Store rejection
 
 ---
 
 ### 🇵🇰 Junior Android & Flutter Engineer — Native Brains *(Mar 2022 – Jan 2023)*
-*Remote | Karachi, Pakistan*
+*Freelance | Karachi, Pakistan*
 
-**IslamForever** — Islamic media platform for Dawat-e-Islami *(100K+ downloads, 50K+ active users)*
-- Built the entire application from scratch — architectural decisions on state management, content caching, video player integration
-- Implemented backend-driven dynamic content architecture eliminating need for new app releases on every update
+**IslamForever** *(Islamic media platform for Dawat-e-Islami)*
+- Designed and built the entire app from scratch: state management, content caching, and video player integration
+- Implemented a backend-driven dynamic content architecture, removing the need for a new release on every content update
 - Delivered consistent UX across Android and iOS from a single Flutter codebase
 
-**Paybag** — Live video shopping platform *(5K+ downloads, 2–3K active users)*
-- Engineered live shopping session flow: real-time video, simultaneous browsing, product capture, one-tap cart — without interrupting the call
-- Resolved critical video session continuity issues across navigation, significantly reducing drop-off
+**Paybag** *(live video shopping platform)*
+- Engineered the live shopping flow: real-time video, product capture, one-tap add-to-cart, without interrupting the call
+- Built the purchase funnel from product selection to order confirmation, delivery scheduling, and real-time order status
+- Resolved video session continuity issues across navigation changes, reducing session drop-off
 
 ---
 
 ### 🇬🇧 Graduate Android Developer — Instant Pickup *(Nov 2021 – Feb 2022)*
-*Remote | United Kingdom*
+*Freelance | United Kingdom*
 
-- Delivered two production Android apps (Driver App & Customer App) for a UK on-demand logistics platform
-- Driver App: GPS navigation, real-time chat, delivery request handling, identity verification
-- Customer App: delivery scheduling, live order tracking, Stripe payment integration
+- Delivered two production Android apps (Driver App and Customer App) for a UK on-demand logistics platform
+- Driver App: real-time delivery requests, turn-by-turn GPS navigation, in-app chat, ratings, and document-based identity verification
+- Customer App: delivery scheduling, vehicle selection, live order tracking, and Stripe payments with full error handling
 
 ---
 
 ### 🇬🇧 Intern Android Developer — Magna Food Service *(Jan 2021 – Jul 2021)*
-*Remote | London, United Kingdom*
+*United Kingdom*
 
-- Built Warehouse Management App: inventory control, pallet tracking, barcode scanning workflows
-- Built Route Management App: delivery assignment, real-time push notifications, driver progress tracking
+- Developed internal Android tools for warehouse inventory management and driver route tracking
+
+---
+
+## 🔐 Security in Practice
+
+- **Authentication:** phone-based sign-in and OTP verification on AWS Cognito and Amplify
+- **Abuse and fraud prevention:** Google Play Integrity API and reCAPTCHA Enterprise, with server-side validation
+- **Secure storage:** Android Keystore handling and corruption recovery
+- **Identity:** KYC and document-based identity verification flows
+- **Learning:** TryHackMe *Pre-Security* and *Cyber Security 101* paths
 
 ---
 
@@ -125,73 +133,55 @@ Currently working remotely with a **France-based company (Gara)** as part of a c
 ![Subscriptions](https://img.shields.io/badge/Subscription%20Systems-FF6B6B?style=for-the-badge)
 ![KYC](https://img.shields.io/badge/KYC%20Flows-2C3E50?style=for-the-badge)
 
-### Backend & APIs
+### Backend, Cloud & Security
+![AWS](https://img.shields.io/badge/AWS%20Cognito%20%26%20Amplify-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-### Monitoring & Quality
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
-![Firebase Crashlytics](https://img.shields.io/badge/Crashlytics-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![JUnit](https://img.shields.io/badge/JUnit%20%26%20Mockk-25A162?style=for-the-badge)
-
-### DevOps & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+### DevOps & Monitoring
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI%2FCD-330F63?style=for-the-badge&logo=gitlab&logoColor=white)
-![Play Store](https://img.shields.io/badge/Play%20Store-414141?style=for-the-badge&logo=googleplay&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+![Firebase Crashlytics](https://img.shields.io/badge/Crashlytics-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Play Store](https://img.shields.io/badge/Play%20Store%20%26%20App%20Store-414141?style=for-the-badge&logo=googleplay&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## 🔭 Focus Areas
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Awais-Mansha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Awais-Mansha&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img src="https://img.shields.io/badge/Building-Fintech%20%26%20Payments-00C896?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Specialty-Authentication%20%26%20Wallets-02569B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Learning-Cryptography%20%26%20Network%20Security-7F52FF?style=for-the-badge" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Awais-Mansha&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🎓 Certifications & Continuous Learning
-
-**✅ Verified Certificate**
-- **Flutter & Dart - The Complete Guide [2022 Edition]** — Udemy / Academind | 42.5 hours | Nov 2021
-  [Verify Certificate](https://ude.my/UC-cb06815b-8782-49fc-b55e-d9592d2a08e3)
-
-**📚 Continuous Professional Development (2017–2022)**
-
-| Course | Platform | Year |
-|--------|----------|------|
-| Advanced Android with Kotlin | Udacity / Google | 2020 |
-| Developing Android Apps with Kotlin | Udacity / Google | 2020 |
-| Modern Android App — Java, MVVM, Dagger2, RxJava | Udemy | 2022 |
-| Advanced Android App Development | Udacity | 2018 |
-| Android MultiScreen Apps & Data Storage | Udacity | 2018 |
-| Android User Experience | Udacity | 2017 |
-| Android User Interface Design | Udacity | 2017 |
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Science — Software Engineering**
+**Bachelor of Science, Software Engineering**
 University of Gujrat, Pakistan | 2017–2021 | CGPA: 3.45 / 4.00
 
 **Final Year Project: Smart Diagnosis System**
-Full-stack IoT health platform — Spring Boot APIs, React kiosk, Angular dashboard, Android app, Raspberry Pi sensors — deployed on AWS using Docker & Kubernetes.
+Full-stack IoT health platform: Spring Boot APIs, React kiosk, Angular dashboard, Android app, and Raspberry Pi sensors, deployed on AWS with Docker and Kubernetes.
+
+---
+
+## 🏅 Certifications & Learning
+
+- **Flutter & Dart: The Complete Guide** (Udemy / Academind, 42.5 hours, Nov 2021): [Verify certificate](https://ude.my/UC-cb06815b-8782-49fc-b55e-d9592d2a08e3)
+- **Cyber Security 101** and **Pre-Security** (TryHackMe)
+- **Android course work** (Udacity / Google and Udemy, 2017–2022): Advanced Android with Kotlin, Developing Android Apps with Kotlin, Modern Android App with Java, MVVM, Dagger2 and RxJava, Advanced Android App Development, Android User Experience and UI Design
 
 ---
 
 ## 📫 Let's Connect
 
-I am open to **senior remote roles, long-term technical collaborations, and fintech projects** worldwide.
+I'm happy to talk about **fintech engineering, mobile security, and technical collaboration**.
 
 | Platform | Link |
 |----------|------|
@@ -199,7 +189,3 @@ I am open to **senior remote roles, long-term technical collaborations, and fint
 | 💼 LinkedIn | [linkedin.com/in/awais-mansha](https://linkedin.com/in/awais-mansha) |
 | 🔗 Upwork | [View Profile & Reviews](https://www.upwork.com/freelancers/~01d78c2074d0e278ff) |
 | 🦊 GitLab | [gitlab.com/Awais-Mansha](https://gitlab.com/Awais-Mansha) |
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Awais-Mansha&color=2E75B6&style=for-the-badge" alt="Profile Views" />
-</p>
